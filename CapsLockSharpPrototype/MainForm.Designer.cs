@@ -76,7 +76,7 @@ namespace CapsLockSharpPrototype
             // 
             this.helpMenuItem.Name = "helpMenuItem";
             this.helpMenuItem.Size = new System.Drawing.Size(124, 22);
-            this.helpMenuItem.Text = "帮助";
+            this.helpMenuItem.Text = "Help";
             this.helpMenuItem.Click += new System.EventHandler(this.HelpMenuItem_Click);
             // 
             // startWithSystem
@@ -84,14 +84,14 @@ namespace CapsLockSharpPrototype
             this.startWithSystem.CheckOnClick = true;
             this.startWithSystem.Name = "startWithSystem";
             this.startWithSystem.Size = new System.Drawing.Size(124, 22);
-            this.startWithSystem.Text = "开机启动";
+            this.startWithSystem.Text = "System startup";
             this.startWithSystem.CheckedChanged += new System.EventHandler(this.startWithSystem_CheckedChanged);
             // 
             // aboutMenuItem
             // 
             this.aboutMenuItem.Name = "aboutMenuItem";
             this.aboutMenuItem.Size = new System.Drawing.Size(124, 22);
-            this.aboutMenuItem.Text = "关于";
+            this.aboutMenuItem.Text = "About";
             this.aboutMenuItem.Click += new System.EventHandler(this.AboutMenuItem_Click);
             // 
             // toolStripMenuItem2
@@ -103,7 +103,7 @@ namespace CapsLockSharpPrototype
             // 
             this.quitMenuItem.Name = "quitMenuItem";
             this.quitMenuItem.Size = new System.Drawing.Size(124, 22);
-            this.quitMenuItem.Text = "退出";
+            this.quitMenuItem.Text = "Quit";
             this.quitMenuItem.Click += new System.EventHandler(this.QuitMenuItem_Click);
             // 
             // splitContainer
@@ -119,7 +119,7 @@ namespace CapsLockSharpPrototype
             // splitContainer.Panel1
             // 
             this.splitContainer.Panel1.Controls.Add(this.label1);
-            this.splitContainer.Panel1.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.splitContainer.Panel1.Font = new System.Drawing.Font("Microsoft YaHei", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             // 
             // splitContainer.Panel2
             // 
@@ -137,7 +137,7 @@ namespace CapsLockSharpPrototype
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(69, 20);
             this.label1.TabIndex = 0;
-            this.label1.Text = "按键定义";
+            this.label1.Text = "Keybindings";
             // 
             // keysListView
             // 
@@ -157,12 +157,12 @@ namespace CapsLockSharpPrototype
             // 
             // columnHeader1
             // 
-            this.columnHeader1.Text = "按键";
+            this.columnHeader1.Text = "Key";
             this.columnHeader1.Width = 125;
             // 
             // columnHeader2
             // 
-            this.columnHeader2.Text = "替换为";
+            this.columnHeader2.Text = "Binding";
             this.columnHeader2.Width = 144;
             // 
             // MainForm
@@ -172,11 +172,10 @@ namespace CapsLockSharpPrototype
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(289, 378);
             this.Controls.Add(this.splitContainer);
-            this.Font = new System.Drawing.Font("微软雅黑", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Font = new System.Drawing.Font("Microsoft YaHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "MainForm";
-            this.Text = "帮助";
+            this.Text = "Settings";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainForm_FormClosing);
             this.Load += new System.EventHandler(this.MainForm_Load);
             this.SizeChanged += new System.EventHandler(this.MainForm_SizeChanged);
